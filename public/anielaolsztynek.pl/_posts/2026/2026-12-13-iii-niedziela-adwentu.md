@@ -25,12 +25,12 @@ Takie jest świadectwo Jana, gdy z Jerozolimy wysłano do niego kapłanów i lew
 - Przypominam, że **Pasterka** będzie o godzinie <u>22:00</u>. Tak jest już od roku 2020.
 - **Intencje mszalne na bieżący tydzień:**
   - poniedziałek: † Helena Żołyniak (od zięcia);
-  - wtorek: †† Z rodziny Czyczyn, Gosk, Korab, Pobudkowskich, Roman, Szczepańskich i Baranowskich;
-  - środa: W intencji Anatola z okazji urodzin i imienin (od siostry Jadwigi);
+  - wtorek: †† z rodz. Czyczyn, Gosk, Korab, Pobudkowskich, Roman, Szczepańskich i Baranowskich;
+  - środa: w intencji Anatola z okazji urodzin i imienin (od siostry Jadwigi);
   - czwartek: † Helena Biała;
-  - piątek: W intencji Teresy z okazji imienin;
-  - sobota: W intencji Jadwigi i Tadeusza z okazji imienin;
-  - niedziela (20.12): <u>9:00</u> † Helena, Antoni, Jan Binkul, Grzegorz i Piotr Naumiuk, Tadeusz Mróz z rodzicami, Teresa Ławczyńska z rodziną oraz Ksiądz Jan Paszulewicz; <u>11:00</u> O zdrowie i błogosławieństwo Boże dla Amelii z okazji 19 urodzin; <u>17:00</u> † Alina Mrozowska i †† z rodziny Mrozowskich i Witek.
+  - piątek: w intencji Teresy z okazji imienin;
+  - sobota: w intencji Jadwigi i Tadeusza z okazji imienin;
+  - niedziela (20.12): <u>9:00</u> † Helena, Antoni, Jan Binkul, Grzegorz i Piotr Naumiuk, Tadeusz Mróz z rodzicami, Teresa Ławczyńska z rodziną oraz Ksiądz Jan Paszulewicz; <u>11:00</u> o zdrowie i błogosławieństwo Boże dla Amelii z okazji 19 urodzin; <u>17:00</u> † Alina Mrozowska i †† z rodziny Mrozowskich i Witek.
 
 
 
