@@ -32,3 +32,5 @@ Takie jest świadectwo Jana, gdy z Jerozolimy wysłano do niego kapłanów i lew
   - sobota: W intencji Jadwigi i Tadeusza z okazji imienin;
   - niedziela (20.12): <u>9:00</u> † Helena, Antoni, Jan Binkul, Grzegorz i Piotr Naumiuk, Tadeusz Mróz z rodzicami, Teresa Ławczyńska z rodziną oraz Ksiądz Jan Paszulewicz; <u>11:00</u> O zdrowie i błogosławieństwo Boże dla Amelii z okazji 19 urodzin; <u>17:00</u> † Alina Mrozowska i †† z rodziny Mrozowskich i Witek.
 
+
+
