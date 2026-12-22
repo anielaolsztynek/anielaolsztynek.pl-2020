@@ -34,8 +34,8 @@ W następną niedzielę obchodzimy **Święto Świętej Rodziny**.
   - wtorek: za parafian;
   - środa: † Halina Masiukiewicz (1 rocznica śmierci);
   - czwartek: <u>8:00</u> w intencji Adama w dniu imienin; <u>22:00</u> za parafian;
-  - piątek - Boże Narodzenie: <u>9:00</u> w intencji Leny z okazji 18 rocznicy urodzin; <u>11:00</u> † Renata Staniszewska; <u>17:00</u> † Zofia i Tadeusz Dobrzyńscy;
-  - sobota - II Dzień Bożego Narodzenia: <u>9:00</u> † Ludwika Śliżewska (9 rocznica śmierci); <u>11:00</u> † Władysław (28 rocznica śmierci), Stanisława i Adam Kozioł;
+  - piątek – Boże Narodzenie: <u>9:00</u> w intencji Leny z okazji 18 rocznicy urodzin; <u>11:00</u> † Renata Staniszewska; <u>17:00</u> † Zofia i Tadeusz Dobrzyńscy;
+  - sobota – II Dzień Bożego Narodzenia: <u>9:00</u> † Ludwika Śliżewska (9 rocznica śmierci); <u>11:00</u> † Władysław (28 rocznica śmierci), Stanisława i Adam Kozioł;
   - niedziela (27.12): <u>9:00</u> †† pogrzebanych w tym roku przez firmę „Arka”; <u>11:00</u> † Marlena Świdzińska-Hacia; <u>17:00</u> † Remigiusz Korgul.
 
 
